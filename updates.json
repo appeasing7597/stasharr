@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "stasharr@appeasing7597": {
+      "updates": [
+        {
+          "version": "1.2.0",
+          "update_link": "https://github.com/appeasing7597/stasharr/releases/download/v1.2.0/stasharr-1.2.0.xpi"
+        }
+      ]
+    }
+  }
+}
