@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.10.1 — 2026-12-05
+
+- **New home.** stasharr moved to [github.com/appeasing7597/stasharr](https://github.com/appeasing7597/stasharr).
+  Updates now come from there; nothing else changed.
+
 ## 1.10.0 — 2026-12-04
 
 - **Indexer name links to the release.** In the search results the source (e.g. NZBgeek) is a
