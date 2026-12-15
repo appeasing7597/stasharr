@@ -41,6 +41,10 @@
         {
           "version": "1.10.0",
           "update_link": "https://github.com/appeasing7597/stasharr/releases/download/v1.10.0/stasharr-1.10.0.xpi"
+        },
+        {
+          "version": "1.10.1",
+          "update_link": "https://github.com/appeasing7597/stasharr/releases/download/v1.10.1/stasharr-1.10.1.xpi"
         }
       ]
     }
